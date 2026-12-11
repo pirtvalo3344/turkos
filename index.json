@@ -1,0 +1,39 @@
+{
+  "repo": "TurkOS Official Store",
+  "version": "1.0",
+  "base_url": "packages/",
+  "packages": [
+    {
+      "id": "merhaba",
+      "name": "Merhaba ELF",
+      "category": "Programlar",
+      "file": "merhaba.elf",
+      "dest": "/Programlar/merhaba.elf",
+      "size": 880
+    },
+    {
+      "id": "cizim",
+      "name": "Cizim ELF",
+      "category": "Programlar",
+      "file": "cizim.elf",
+      "dest": "/Programlar/cizim.elf",
+      "size": 1252
+    },
+    {
+      "id": "melodi1",
+      "name": "Melodi 1",
+      "category": "Muzik",
+      "file": "melodi1.mp3",
+      "dest": "/Muzik/melodi1.mp3",
+      "size": 32201
+    },
+    {
+      "id": "turkos_png",
+      "name": "TurkOS Duvar Kagidi",
+      "category": "Resimler",
+      "file": "turkos.png",
+      "dest": "/Resimler/turkos.png",
+      "size": 2329
+    }
+  ]
+}
