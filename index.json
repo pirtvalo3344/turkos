@@ -1,6 +1,6 @@
 {
   "repo": "TurkOS Official Store",
-  "version": "1.0",
+  "version": "1.1",
   "base_url": "packages/",
   "packages": [
     {
@@ -34,6 +34,46 @@
       "file": "turkos.png",
       "dest": "/Resimler/turkos.png",
       "size": 2329
+    },
+    {
+      "id": "neofetch",
+      "name": "Sistem Bilgisi (Neofetch)",
+      "category": "Sistem",
+      "file": "neofetch.elf",
+      "dest": "/Programlar/neofetch.elf",
+      "size": 5716
+    },
+    {
+      "id": "takvim",
+      "name": "Takvim ve Ajanda",
+      "category": "Verimlilik",
+      "file": "takvim.elf",
+      "dest": "/Programlar/takvim.elf",
+      "size": 5836
+    },
+    {
+      "id": "kronometre",
+      "name": "Saat, Alarm ve Kronometre",
+      "category": "Verimlilik",
+      "file": "kronometre.elf",
+      "dest": "/Programlar/kronometre.elf",
+      "size": 5612
+    },
+    {
+      "id": "ascii",
+      "name": "ASCII ve Renk Secici",
+      "category": "Gelistirici",
+      "file": "ascii.elf",
+      "dest": "/Programlar/ascii.elf",
+      "size": 5680
+    },
+    {
+      "id": "mayin",
+      "name": "Mayin Tarlasi",
+      "category": "Oyunlar",
+      "file": "mayin.elf",
+      "dest": "/Programlar/mayin.elf",
+      "size": 5660
     }
   ]
 }
