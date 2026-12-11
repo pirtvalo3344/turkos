@@ -1,6 +1,6 @@
 {
   "repo": "TurkOS Official Store",
-  "version": "1.1",
+  "version": "2.0",
   "base_url": "packages/",
   "packages": [
     {
@@ -74,6 +74,238 @@
       "file": "mayin.elf",
       "dest": "/Programlar/mayin.elf",
       "size": 5660
+    },
+    {
+      "id": "wordpad",
+      "name": "Zengin Metin Duzenleyici",
+      "category": "Verimlilik",
+      "file": "wordpad.elf",
+      "dest": "/Programlar/wordpad.elf",
+      "size": 5836
+    },
+    {
+      "id": "pdf_reader",
+      "name": "PDF ve Belge Okuyucu",
+      "category": "Verimlilik",
+      "file": "pdf_reader.elf",
+      "dest": "/Programlar/pdf_reader.elf",
+      "size": 5828
+    },
+    {
+      "id": "etablo",
+      "name": "E-Tablo (Basit Excel)",
+      "category": "Verimlilik",
+      "file": "etablo.elf",
+      "dest": "/Programlar/etablo.elf",
+      "size": 5836
+    },
+    {
+      "id": "sunum",
+      "name": "Sunum Goruntuleyici",
+      "category": "Verimlilik",
+      "file": "sunum.elf",
+      "dest": "/Programlar/sunum.elf",
+      "size": 5828
+    },
+    {
+      "id": "boya_pkg",
+      "name": "Basit Cizim (Paint)",
+      "category": "Medya",
+      "file": "boya_pkg.elf",
+      "dest": "/Programlar/boya_pkg.elf",
+      "size": 5824
+    },
+    {
+      "id": "pixel_art",
+      "name": "Piksel Sanat Editoru",
+      "category": "Medya",
+      "file": "pixel_art.elf",
+      "dest": "/Programlar/pixel_art.elf",
+      "size": 5824
+    },
+    {
+      "id": "ses_mikser",
+      "name": "Ses Mikseri",
+      "category": "Medya",
+      "file": "ses_mikser.elf",
+      "dest": "/Programlar/ses_mikser.elf",
+      "size": 5808
+    },
+    {
+      "id": "font_view",
+      "name": "Yazi Tipi Goruntuleyici",
+      "category": "Medya",
+      "file": "font_view.elf",
+      "dest": "/Programlar/font_view.elf",
+      "size": 5832
+    },
+    {
+      "id": "img_crop",
+      "name": "Gorsel Boyutlandirici",
+      "category": "Medya",
+      "file": "img_crop.elf",
+      "dest": "/Programlar/img_crop.elf",
+      "size": 5832
+    },
+    {
+      "id": "rec_screen",
+      "name": "Ekran Kaydedici",
+      "category": "Medya",
+      "file": "rec_screen.elf",
+      "dest": "/Programlar/rec_screen.elf",
+      "size": 5816
+    },
+    {
+      "id": "net_mgr",
+      "name": "Ag Yoneticisi",
+      "category": "Ag",
+      "file": "net_mgr.elf",
+      "dest": "/Programlar/net_mgr.elf",
+      "size": 5808
+    },
+    {
+      "id": "dns_lookup",
+      "name": "DNS Sorgulama Araci",
+      "category": "Ag",
+      "file": "dns_lookup.elf",
+      "dest": "/Programlar/dns_lookup.elf",
+      "size": 5820
+    },
+    {
+      "id": "sniffer",
+      "name": "Paket Yakalayici (Sniffer)",
+      "category": "Ag",
+      "file": "sniffer.elf",
+      "dest": "/Programlar/sniffer.elf",
+      "size": 5836
+    },
+    {
+      "id": "game_mines",
+      "name": "Mayin Tarlasi",
+      "category": "Oyunlar",
+      "file": "game_mines.elf",
+      "dest": "/Programlar/game_mines.elf",
+      "size": 5816
+    },
+    {
+      "id": "game_tetris",
+      "name": "Tetris",
+      "category": "Oyunlar",
+      "file": "game_tetris.elf",
+      "dest": "/Programlar/game_tetris.elf",
+      "size": 5800
+    },
+    {
+      "id": "game_solit",
+      "name": "Solitaire",
+      "category": "Oyunlar",
+      "file": "game_solit.elf",
+      "dest": "/Programlar/game_solit.elf",
+      "size": 5808
+    },
+    {
+      "id": "game_arkan",
+      "name": "Breakout / Arkanoid",
+      "category": "Oyunlar",
+      "file": "game_arkan.elf",
+      "dest": "/Programlar/game_arkan.elf",
+      "size": 5828
+    },
+    {
+      "id": "game_2048",
+      "name": "2048",
+      "category": "Oyunlar",
+      "file": "game_2048.elf",
+      "dest": "/Programlar/game_2048.elf",
+      "size": 5796
+    },
+    {
+      "id": "game_sudoku",
+      "name": "Sudoku",
+      "category": "Oyunlar",
+      "file": "game_sudoku.elf",
+      "dest": "/Programlar/game_sudoku.elf",
+      "size": 5800
+    },
+    {
+      "id": "game_chess",
+      "name": "Satranc",
+      "category": "Oyunlar",
+      "file": "game_chess.elf",
+      "dest": "/Programlar/game_chess.elf",
+      "size": 5804
+    },
+    {
+      "id": "game_dama",
+      "name": "Dama",
+      "category": "Oyunlar",
+      "file": "game_dama.elf",
+      "dest": "/Programlar/game_dama.elf",
+      "size": 5796
+    },
+    {
+      "id": "game_invad",
+      "name": "Space Invaders",
+      "category": "Oyunlar",
+      "file": "game_invad.elf",
+      "dest": "/Programlar/game_invad.elf",
+      "size": 5816
+    },
+    {
+      "id": "game_pacman",
+      "name": "Pacman",
+      "category": "Oyunlar",
+      "file": "game_pacman.elf",
+      "dest": "/Programlar/game_pacman.elf",
+      "size": 5800
+    },
+    {
+      "id": "game_doom",
+      "name": "Doom (Mini Port)",
+      "category": "Oyunlar",
+      "file": "game_doom.elf",
+      "dest": "/Programlar/game_doom.elf",
+      "size": 5820
+    },
+    {
+      "id": "game_zork",
+      "name": "Metin Macera (Zork)",
+      "category": "Oyunlar",
+      "file": "game_zork.elf",
+      "dest": "/Programlar/game_zork.elf",
+      "size": 5828
+    },
+    {
+      "id": "kbd_test",
+      "name": "Klavye Test Araci",
+      "category": "Donanim",
+      "file": "kbd_test.elf",
+      "dest": "/Programlar/kbd_test.elf",
+      "size": 5828
+    },
+    {
+      "id": "mouse_test",
+      "name": "Fare Hassasiyet Testi",
+      "category": "Donanim",
+      "file": "mouse_test.elf",
+      "dest": "/Programlar/mouse_test.elf",
+      "size": 5836
+    },
+    {
+      "id": "pixel_test",
+      "name": "Olu Piksel Testi",
+      "category": "Donanim",
+      "file": "pixel_test.elf",
+      "dest": "/Programlar/pixel_test.elf",
+      "size": 5812
+    },
+    {
+      "id": "osk_kbd",
+      "name": "Sanal Ekran Klavyesi",
+      "category": "Donanim",
+      "file": "osk_kbd.elf",
+      "dest": "/Programlar/osk_kbd.elf",
+      "size": 5828
     }
   ]
 }
